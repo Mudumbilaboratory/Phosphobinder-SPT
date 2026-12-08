@@ -1,8 +1,9 @@
 # Phosphobinder-SPT
-Contains code to obtain the dwell times for de novo phosphobinder single-particle tracking (SPT)
+A MATLAB pipeline that takes single-molecule tracks from TRACK-IT, uses DC-MSS to classify each track by diffusion mode. The code then reports the unweighted dwell times for each cell in each class as well as the average weighted dwell times for each cell across movement classes. 
 
-## Requirements
+## Requirements 
 - TrackIt from the GebhardtLab: https://gitlab.com/GebhardtLab/TrackIt
 - DC-MSS from kjaqaman: https://github.com/kjaqaman/DC-MSS
-- MATLAB 
-  
+- MATLAB (developed and tested R2025b)
+
+
